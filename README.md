@@ -25,7 +25,7 @@ matplotlib → Creating charts and plots
 
 seaborn → Enhancing visualization with styling and statistical context
 
-📂 Dataset
+📂 Dataset.
 The dataset consists of product categories (laptops, processors, graphics cards, storage, RAM) with attributes:
 
 Value → Represents assigned numerical values
