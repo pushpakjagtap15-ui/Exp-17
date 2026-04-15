@@ -1,7 +1,7 @@
 README – Experiment 17
 Statistical and Specialized Visualization
 
-📌 Student Details
+
 Name: Pushpak J
 
 PRN: 25070123148
